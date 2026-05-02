@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    padding: 60px;
+}
+
+.container {
+    max-width: 600px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.count-display {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+#count {
+    font-weight: bold;
+}
+
+/* Error Message Styling */
+#error-msg {
+    color: #ff4d4d; /* Red color for error */
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+    opacity: 0; /* Hidden by default but reserves vertical space */
+    transition: opacity 0.2s ease;
+}
+
+/* Class added via JavaScript to show the error */
+#error-msg.show {
+    opacity: 1; 
+}
+
+/* Button Layout */
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 10px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn:active {
+    opacity: 0.8;
+}
+
+/* White buttons (Increment/Decrement) */
+.btn-light {
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+}
+
+/* Dark outline button (Clear) */
+.btn-dark {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    display: none; /* Hidden by default when count is 0 */
+}
